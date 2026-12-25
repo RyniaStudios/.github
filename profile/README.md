@@ -10,7 +10,7 @@ An independent studio building lightweight websites and open-source developer to
 
 The work starts with a simple question. What does this actually need to do?
 
-[Website](https://ryniastudios.pages.dev) · [Open source](https://github.com/Rynia/wirepulse) · [Get in touch](mailto:ryniastudios@gmail.com)
+[Website](https://ryniastudios.com.tr) · [Open source](https://github.com/Rynia/wirepulse) · [Get in touch](mailto:ryniastudios@gmail.com)
 
 ## Selected work
 
@@ -22,7 +22,7 @@ A website for a family-run food producer on Turkey's Aegean coast. Built with na
 
 An open-source TypeScript compiler that turns architecture descriptions into zero-JS animated SVGs for GitHub READMEs. It has zero runtime dependencies. Try it in the [Live Studio](https://rynia.github.io/wirepulse/).
 
-### [Rynia Studios](https://ryniastudios.pages.dev)
+### [Rynia Studios](https://ryniastudios.com.tr)
 
 Our bilingual (EN/TR) studio website. It ships 1.77 KB of JavaScript and runs on Cloudflare Pages.
 
@@ -38,4 +38,4 @@ Project inquiries: [ryniastudios@gmail.com](mailto:ryniastudios@gmail.com)
 
 ---
 
-[Website](https://ryniastudios.pages.dev) · [X](https://x.com/RyniaStudio) · [Instagram](https://www.instagram.com/ryniastudio/)
+[Website](https://ryniastudios.com.tr) · [X](https://x.com/RyniaStudio) · [Instagram](https://www.instagram.com/ryniastudio/)
