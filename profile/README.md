@@ -1,43 +1,41 @@
-# 🏛️ RYNIA STUDIOS
-### *Forging Ambient Systems, Local-First Mobile Operating Systems & Immersive 3D Web Experiences.*
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./studio-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./studio-light.svg">
+  <img src="./studio-light.svg" alt="Rynia Studios. Craft over bloat. Independent development studio." width="100%">
+</picture>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=1,9,20&height=200&section=header&text=RYNIA%20STUDIOS&fontSize=48&fontColor=ffffff&animation=fadeIn" width="100%" />
-</p>
+# Rynia Studios
 
-<p align="center">
-  <a href="https://ryniastudios.netlify.app"><img src="https://img.shields.io/badge/Official_Website-ryniastudios.netlify.app-000000?style=for-the-badge&logo=netlify&logoColor=00C7B7" alt="Website" /></a>
-  <a href="https://rynia.github.io/KALANLA/"><img src="https://img.shields.io/badge/Flagship_Product-KALANLA-10B981?style=for-the-badge&logo=googleplay&logoColor=white" alt="KALANLA" /></a>
-  <img src="https://img.shields.io/badge/Philosophy-Local--First%20%26%20Zero--Waste-F59E0B?style=for-the-badge" alt="Philosophy" />
-</p>
+An independent studio building lightweight websites and open-source developer tools.
+
+The work starts with a simple question. What does this actually need to do?
+
+[Website](https://ryniastudios.pages.dev) · [Open source](https://github.com/Rynia/wirepulse) · [Get in touch](mailto:ryniastudios@gmail.com)
+
+## Selected work
+
+### [Özmenler Cunda Enginarcısı](https://cunda-enginarcisi.pages.dev)
+
+A website for a family-run food producer on Turkey's Aegean coast. Built with native HTML, CSS and JavaScript, and hosted on Cloudflare Pages.
+
+### [wirepulse](https://github.com/Rynia/wirepulse)
+
+An open-source TypeScript compiler that turns architecture descriptions into zero-JS animated SVGs for GitHub READMEs. It has zero runtime dependencies. Try it in the [Live Studio](https://rynia.github.io/wirepulse/).
+
+### [Rynia Studios](https://ryniastudios.pages.dev)
+
+Our bilingual (EN/TR) studio website. It ships 1.77 KB of JavaScript and runs on Cloudflare Pages.
+
+## How we build
+
+**Start small.** · **Keep dependencies deliberate.** · **Make the result inspectable.**
+
+## Behind the studio
+
+Founded and independently run by [Muharrem Özmen](https://github.com/Rynia).
+
+Project inquiries: [ryniastudios@gmail.com](mailto:ryniastudios@gmail.com)
 
 ---
 
-## ⚔️ Studio Manifesto & Philosophy
-
-At **Rynia Studios**, we reject bloated, invasive, and subscription-hostile software. We build software as digital craftsmanship:
-
-1. 🔒 **Local-First & Zero Tracking:** Your personal data, groceries, habits, and telemetry belong strictly to your device.
-2. ⚡ **Deterministic & Ambient:** Fast, zero-lag, offline-first architectures that quietly solve everyday friction without demanding constant attention.
-3. 🎨 **High-Impact Aesthetics:** Combining modern industrial titanium design, haptic tactile depth, and real-time 3D WebGL experiences.
-
----
-
-## 🚀 Studio Ecosystem & Flagship Products
-
-| Product | Ecosystem | Stack | Status |
-|:---|:---|:---|:---|
-| **[KALANLA](https://github.com/Rynia/KALANLA)** | Smart Kitchen OS & Waste Telemetry | React Native, TypeScript, Expo | 🟢 Google Play Closed Beta & App Store Enrolled |
-| **[Rynia Studios Web](https://github.com/Rynia/RyniaStudioSite)** | Immersive 3D Interactive Showcase | Three.js, GSAP, Lenis, Vite | 🟢 Live ([ryniastudios.netlify.app](https://ryniastudios.netlify.app)) |
-
----
-
-## 📬 Connect & Collaborate
-
-* 🌐 **Showcase:** [ryniastudios.netlify.app](https://ryniastudios.netlify.app)
-* 📧 **Official Inquiries:** `ryniastudios@gmail.com`
-* 🛠️ **Founder:** [Muharrem Özmen (@Rynia)](https://github.com/Rynia)
-
-<p align="center">
-  <b>Rynia Studios</b> © 2026 • <i>Crafted with precision.</i>
-</p>
+[Website](https://ryniastudios.pages.dev) · [X](https://x.com/RyniaStudio) · [Instagram](https://www.instagram.com/ryniastudio/)

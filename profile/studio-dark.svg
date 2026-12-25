@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="100%" role="img" aria-labelledby="title desc">
+  <title id="title">Rynia Studios: Craft over bloat.</title>
+  <desc id="desc">Independent development studio. A diagram shows one source, Rynia, branching into two outputs: Web and Open source.</desc>
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .label { font: 600 14px ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace; letter-spacing: 2.8px; fill: #98a599; }
+    .headline { font-size: 58px; font-weight: 700; letter-spacing: -2px; fill: #edf2eb; }
+    .accent { fill: #bef264; }
+    .sub { font-size: 20px; fill: #98a599; }
+    .box { fill: #101510; stroke: #263127; stroke-width: 1.5; }
+    .name { font-size: 17px; font-weight: 600; fill: #edf2eb; text-anchor: middle; }
+    .wire { fill: none; stroke: #98a599; stroke-width: 1.5; stroke-opacity: 0.55; }
+    .pulse { fill: none; stroke: #bef264; stroke-width: 2.5; stroke-dasharray: 10 200; stroke-dashoffset: 10; opacity: 0; animation: 6s linear infinite; }
+    .to-web { animation-name: to-web; }
+    .to-open { animation-name: to-open; }
+    @keyframes to-web {
+      0% { stroke-dashoffset: 10; opacity: 1; }
+      44% { stroke-dashoffset: -100; opacity: 1; }
+      44.1%, 100% { stroke-dashoffset: -100; opacity: 0; }
+    }
+    @keyframes to-open {
+      0%, 49.9% { stroke-dashoffset: 10; opacity: 0; }
+      50% { stroke-dashoffset: 10; opacity: 1; }
+      94% { stroke-dashoffset: -100; opacity: 1; }
+      94.1%, 100% { stroke-dashoffset: -100; opacity: 0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .pulse { animation: none; opacity: 0; }
+    }
+  </style>
+
+  <rect x="0.5" y="0.5" width="1199" height="279" rx="16" fill="#090c0a" stroke="#263127"/>
+
+  <text class="label" x="64" y="86">RYNIA STUDIOS</text>
+  <text class="headline" x="61" y="156">Craft over bloat<tspan class="accent">.</tspan></text>
+  <text class="sub" x="64" y="202">Independent development studio</text>
+
+  <path class="wire" d="M820 140H910V96Q910 84 922 84H1000"/>
+  <path class="wire" d="M910 140V184Q910 196 922 196H1000"/>
+  <path class="pulse to-web" pathLength="100" d="M820 140H910V96Q910 84 922 84H1000"/>
+  <path class="pulse to-open" pathLength="100" d="M820 140H910V184Q910 196 922 196H1000"/>
+  <rect x="905" y="135" width="10" height="10" rx="1.5" fill="#bef264" stroke="#bef264"/>
+
+  <rect class="box" x="700" y="116" width="120" height="48" rx="8"/>
+  <text class="name" x="760" y="146">Rynia</text>
+  <rect class="box" x="1000" y="60" width="136" height="48" rx="8"/>
+  <text class="name" x="1068" y="90">Web</text>
+  <rect class="box" x="1000" y="172" width="136" height="48" rx="8"/>
+  <text class="name" x="1068" y="202">Open source</text>
+</svg>
